@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Classical Music Guide</title>
+  <meta name="description"
+    content="A compact, personal introduction to classical music, with a focus on Chopin and a student performance video." />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Go to homepage">
+        <span class="brand-mark" aria-hidden="true">♪</span>
+        <span class="brand-text">Classical Music Guide</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="./index.html" aria-current="page">Home</a>
+        <a href="./history.html">History</a>
+        <a href="./chopin.html">Chopin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Classical music</h1>
+          <p class="lead">
+            This site is a short introduction to classical music: what it is and how it evolved.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="./history.html">Start with the timeline</a>
+            <a class="btn btn-ghost" href="./chopin.html">Jump to Chopin</a>
+          </div>
+
+          <p class="small muted">
+            Quick navigation:
+            <a href="#what">What it is</a> ·
+            <a href="#how-to-listen">How to listen</a>
+          </p>
+        </div>
+
+        <figure class="hero-media">
+          <img src="./images/hero-1200.jpg" srcset="./images/hero-1200.jpg 1200w, ./images/hero-2400.jpg 2400w"
+            sizes="(max-width: 900px) 100vw, 48vw" width="1200" height="800"
+            alt="A stylized image of piano keys and sheet music." loading="lazy" />
+          <figcaption class="muted small">A language of sound: pattern, tension, release.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="what" class="section">
+      <div class="container content-grid">
+        <div>
+          <h2>What “classical music” means here</h2>
+          <p>
+            People use “classical” to mean “old,” “fancy,” or “music for experts.” That mindset scares beginners away.
+            On this site, classical music simply means a long tradition of written music where composers develop ideas
+            over time—like building an argument, but with sound. You can enjoy it with zero theory, as long as you know
+            what to listen for: contrast, repetition, and emotions.
+          </p>
+          <p>
+            The goal is not to memorize names and dates. The goal is to recognize how different eras solved the same
+            artistic problem: how to shape time into meaning.
+          </p>
+        </div>
+
+        <aside class="card">
+          <h3 class="card-title">A 30-second listening checklist</h3>
+          <ul class="checklist">
+            <li>What repeats? (a theme, rhythm, texture)</li>
+            <li>What changes? (key, volume, register, speed)</li>
+            <li>Where does it “breathe”? (pauses, cadences)</li>
+            <li>What emotion does the pacing create?</li>
+          </ul>
+          <p class="small muted">Tip: listen once for structure, once for feeling.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="how-to-listen" class="section section-alt">
+      <div class="container">
+        <h2>How to use this website</h2>
+        <div class="tiles">
+          <article class="tile">
+            <h3>1) History, in four stops</h3>
+            <p>
+              A compact timeline: Baroque → Classical → Romantic → Modern. It’s not a textbook—just enough context to
+              hear what changed and why.
+            </p>
+            <a class="text-link" href="./history.html#periods">Go to periods →</a>
+          </article>
+
+          <article class="tile">
+            <h3>2) A focus on Chopin</h3>
+            <p>
+              Chopin wrote for the piano like it could sing. I focus on how his music balances technique and
+              vulnerability.
+            </p>
+            <a class="text-link" href="./chopin.html">Go to Chopin →</a>
+          </article>
+
+          <article class="tile">
+            <h3>3) A student performance</h3>
+            <p>
+              One page includes a short performance video (under 10MB) to show the music as lived experience, not just
+              facts.
+            </p>
+            <a class="text-link" href="./chopin.html#video">Watch the video section →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="small">© <span id="year"></span> Classical Music Guide</p>
+      <p class="small muted">
+  Images sourced from public-domain artworks and educational archives.
+</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+
+</html>
